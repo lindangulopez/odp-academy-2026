@@ -7,7 +7,7 @@ The course notebook works with Tanzania and Unguja. This tutorial takes the same
 You need a Small ODP Workspace with `odp-sdk` installed. If you have not opened one yet, start with [Tutorial: from an ODP Workspace to QGIS](module-3-workspace-tutorial.md). The course notebook, `WIO_Code_ReadWrite_Python.ipynb`, is under *Downloads* on the lesson page.
 
 !!! note "Status, 29 November 2026"
-    The code below follows the course notebook and the [ODP SDK documentation](https://docs.hubocean.earth/reference/sdk/). I have tested the part that runs without ODP (building the 50 rows in step 5) on my own computer. The ODP calls are not run yet: my Workspace had no `odp-sdk` on 29 November. Results go on this page once they are.
+    The code below follows the course notebook and the [ODP SDK documentation](https://docs.hubocean.earth/reference/sdk/). Once my Workspace had `odp-sdk`, the write-back in step 5 ran into my practice dataset, *Group 21 - Linda - practice*: the screenshot is at the end of step 5.
 
 ## The rule: let ODP make the data small
 
@@ -161,6 +161,11 @@ my_ds.table.stats().num_rows
 ```
 
 **(iv) Check it.** In **My Data** the table and its column descriptions show on the dataset page. In **Map Explorer**, switch on **Search in private data**, find the dataset and add it to the map.
+
+The result in my practice dataset, 29 November 2026, in the table explorer: the five columns, the rows by layer, and the protected areas and canyons on the map.
+
+![ODP table explorer: my Wild Coast table in the practice dataset, with columns layer, name, detail, note and geometry, and the protected areas and canyons on the map](img/module3/practice_table.png)
+<small>Data: ProtectedSeas Navigator V2 (CC BY 4.0); Seafloor Geomorphic Features Map, GRID-Arendal (CC BY 4.0), Harris et al. 2014; via the Ocean Data Platform.</small>
 
 ## When it goes wrong
 
