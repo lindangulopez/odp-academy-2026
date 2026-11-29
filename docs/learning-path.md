@@ -7,7 +7,7 @@ The course runs from 12 November to 18 December 2026, 2 to 4 hours a week. A new
 | **Week of 9 Nov** | Sign-up, then Module 1 opens Fri 13 Nov | ODP account; Welcome and Sign-up; Module 1: Explore | Welcome and Module 1 done |
 | **Thu 12 Nov** | Opening webinar | Timeline, groups and how ODP works | Watched |
 | **Sun 22 Nov** | Module 2: GIS (opened Thu 19 Nov) | All eight lessons, [the Wild Coast exercise](module-2-wild-coast.md) and Lab 2 | **Module 2 certificate, 22 Nov** |
-| **26 Nov to 2 Dec** | Module 3: Code opens Thu 26 Nov | The Module 3 notebooks | Module 3 certificate |
+| **Sun 29 Nov** | Module 3: Code (opened Thu 26 Nov) | The Workspace, the Python and R notebooks, Lab 3 and the AI-helper lesson | **Module 3 certificate, 29 Nov** |
 | **3 Dec to 9 Dec** | Module 4: Plan opens Thu 3 Dec | Module 4 in SeaSketch | Module 4 certificate |
 | **Thu 10 Dec** | Closing webinar, 10:00-11:30 Paris | Watch the recording if I can't attend | Watched |
 | **By Fri 18 Dec** | Course closes | Anything left | Full course certificate |
@@ -18,6 +18,10 @@ The course runs from 12 November to 18 December 2026, 2 to 4 hours a week. A new
 <div class="story" markdown="1">
 
 <div class="timeline" markdown="1">
+<div class="entry" markdown="1">
+<span class="date">29 November 2026, night</span>
+**Module 3 done**, certificate issued by HUB Ocean. A Small Workspace, the read-and-write notebooks in Python and R, Lab 3 with Group 21's shared dataset, and the optional AI-helper lesson: 4,071 OBIS species records for my place written to ODP with full metadata. Three tutorials on the [Module 3 page](module-3-code.md). My Module 2 layers are now a dataset on Zenodo, [doi:10.5281/zenodo.24659418](https://doi.org/10.5281/zenodo.24659418).
+</div>
 <div class="entry" markdown="1">
 <span class="date">22 November 2026, late</span>
 **Module 2 done**, certificate issued by HUB Ocean. Next, after the course: a Zenodo article on the Wild Coast seafloor, over the holidays. See [below](#after-the-course-a-zenodo-article).
@@ -67,6 +71,8 @@ It is also a test of something I care about at work: how an analysis made with O
 
 Then the DOI goes on this site, the [story map](https://arcg.is/1GHyu43) and my personal site.
 
+**Already done, 29 November.** The five derived layers have their own DOI, as a dataset on Zenodo: [doi:10.5281/zenodo.24659418](https://doi.org/10.5281/zenodo.24659418) (CC BY 4.0). The article will cite it. For step 1b, the OBIS species records are in, for the whole of my place: 4,071 records of 762 taxa, most of them close inshore; they still have to be clipped to the two canyons.
+
 **What the article will say.** The Wild Coast has no seamount within 190 km, and no small seamount within 345 km. Instead it has one of South Africa's narrowest shelves (median 14 km) and the most submarine canyons per 100 km of coast, two of them within 8 km of shore. Those two canyons lie just outside the Pondoland Marine Protected Area.
 
 **What it will propose.** That the Pondoland MPA be extended south, to include the two shelf-incising canyons off Port St Johns. The article starts where my Module 2 work went: from a global seamount file, to the canyons the Wild Coast has instead, to my Lab 2 place.
@@ -83,4 +89,4 @@ The proposal stands only on evidence, so step 1b tests it. Shape alone is not en
 
 ## How I will know it worked
 
-By 18 December: (i) four module certificates and the course certificate, (ii) one map of my place made from ODP data (done, [Lab 2](module-2-gis.md#lab-2-port-st-johns-canyons)), (iii) one notebook that runs in an ODP Workspace. After the holidays: (iv) the Zenodo article, with a DOI and a SWHID.
+By 18 December: (i) four module certificates and the course certificate, (ii) one map of my place made from ODP data (done, [Lab 2](module-2-gis.md#lab-2-port-st-johns-canyons)), (iii) one notebook that runs in an ODP Workspace (done, 29 November: [three](module-3-code.md)). After the holidays: (iv) the Zenodo article, with a DOI and a SWHID.

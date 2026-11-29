@@ -92,7 +92,7 @@ The records crowd the inshore corner near Port St Johns, where line-fish are lan
 
 To save the map from the notebook, add one line at the end of its map cell: `ax.figure.savefig("obis_records_port_st_johns.png", dpi=200, bbox_inches="tight")`.
 
-I tested the OBIS part on my own computer; the ODP part runs in the Workspace. Two fields stay by hand, because code does not save them: the **Provider**, and **Manage Access** (the group as Viewer).
+I tested the OBIS part on my own computer, then ran the whole notebook in my Workspace on 29 November: 4,071 rows in the new dataset, and the description, licence, citation and additional info all set. Two fields stay by hand, because code does not save them: the **Provider**, and **Manage Access** (the group as Viewer).
 
 What the AI did: it wrote the code, read the licences and drafts the description from the data. What stays yours: check the licence table, the records left out, and the printed description before they go on ODP, then the dataset page after.
 

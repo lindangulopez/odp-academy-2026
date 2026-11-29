@@ -161,14 +161,14 @@ ODP data in QGIS or ArcGIS, Lab 2: Map my place.
 
 <span class="badge">Done, certificate 22 Nov</span>
 </div>
-<div class="card next" markdown="1">
+<div class="card done" markdown="1">
 <span class="when">Thu 26 Nov</span>
 
 #### [3. Code](module-3-code.md)
 
-Notebooks in an ODP Workspace, Python or R.
+Notebooks in an ODP Workspace, Python and R, Lab 3: Our places together.
 
-<span class="badge">Not open yet</span>
+<span class="badge">Done, certificate 29 Nov</span>
 </div>
 <div class="card next" markdown="1">
 <span class="when">Thu 3 Dec</span>
@@ -177,7 +177,7 @@ Notebooks in an ODP Workspace, Python or R.
 
 Marine spatial planning in SeaSketch.
 
-<span class="badge">Not open yet</span>
+<span class="badge">Opens Thu 3 Dec</span>
 </div>
 </div>
 
