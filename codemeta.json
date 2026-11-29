@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "type": "SoftwareSourceCode",
+  "name": "ODP Academy, Working with Ocean Data on ODP: progress site and notebooks",
+  "description": "My progress site and notebooks for the ODP Academy course Working with Ocean Data on ODP (HUB Ocean, WIOMSA and SeaSketch, November to December 2026). It holds a MkDocs story-map site and Python notebooks on the Ocean Data Platform (ODP): the Wild Coast seafloor exercise (Module 2), which finds canyons, not seamounts, off the Wild Coast of South Africa; reading and writing ODP tables from an ODP Workspace (Module 3); preparing the Lab 3 group and own datasets; and bringing OBIS species records for my Lab 2 place, the Port St Johns canyons, into ODP with full metadata. Derived layers are in outputs/.",
+  "author": [
+    {
+      "type": "Person",
+      "id": "https://orcid.org/0009-0009-5689-7148",
+      "givenName": "Linda",
+      "familyName": "Angulo Lopez"
+    }
+  ],
+  "codeRepository": "https://github.com/lindangulopez/odp-academy-2026",
+  "url": "https://lindangulopez.github.io/odp-academy-2026/",
+  "issueTracker": "https://github.com/lindangulopez/odp-academy-2026/issues",
+  "dateCreated": "2026-11-22",
+  "dateModified": "2026-11-29",
+  "developmentStatus": "https://www.repostatus.org/#active",
+  "programmingLanguage": [
+    "Python",
+    "Markdown"
+  ],
+  "runtimePlatform": "Python 3",
+  "softwareRequirements": [
+    "mkdocs==1.6.1",
+    "mkdocs-material==9.7.7",
+    "pymdown-extensions==11.0.1",
+    "geopandas",
+    "pandas",
+    "shapely",
+    "matplotlib",
+    "requests",
+    "pyarrow",
+    "odp-sdk"
+  ],
+  "keywords": [
+    "Ocean Data Platform",
+    "HUB Ocean",
+    "ODP Academy",
+    "Wild Coast",
+    "South Africa",
+    "submarine canyons",
+    "marine protected areas",
+    "OBIS",
+    "GIS",
+    "Jupyter notebook"
+  ],
+  "relatedLink": [
+    "https://doi.org/10.5281/zenodo.24659418",
+    "https://app.hubocean.earth/catalog/dataset/363b2cc8-dcac-4ef8-aed0-44464d365eee",
+    "https://arcg.is/1GHyu43"
+  ]
+}
