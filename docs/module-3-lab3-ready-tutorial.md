@@ -67,6 +67,28 @@ In the assignment box: the link, and one line on what the data shows. Mine:
 
 > My place, the Port St Johns canyons, holds two submarine canyons that cut the narrow shelf within 8 km of the shore, and the map shows them mostly outside the Pondoland Marine Protected Area, just to its south.
 
+## Going further: species records with an AI helper
+
+The optional lesson *Code with an AI helper* brings outside data into ODP for your place, with full metadata. The course gives a helper file for AI assistants, *ODP AI Helper* (v0.4): it tells the AI how ODP works, and never to ask for your API key. I used it with Claude Code, which wrote [`lab3_ai_helper_obis_species.ipynb`](https://github.com/lindangulopez/odp-academy-2026/blob/main/notebooks/lab3_ai_helper_obis_species.ipynb). It runs in a Workspace, so no key is needed.
+
+The notebook (i) reads my place from my own dataset, (ii) asks [OBIS](https://obis.org), the Ocean Biodiversity Information System, for the species records inside it, (iii) leaves out records whose source is restricted, (iv) writes the rest into a new dataset, *Group 21 - Linda - species*, as a table with a description for each column, and (v) sets the description, tags, licence, citation and additional info by code. Make the empty dataset in My Data first: the SDK cannot create one.
+
+For the Port St Johns canyons, OBIS holds 4,172 records from 37 source datasets, 1900 to 2026, mostly line-fish: groupers (*Epinephelus*), the *Chrysoblephus* sea breams, and tiger sharks. Their licences differ:
+
+| Licence | Source datasets |
+| --- | --- |
+| CC BY 4.0 | 23 |
+| CC BY-NC 4.0 | 8 |
+| CC0 1.0 | 4 |
+| ODC-By 1.0 | 1 |
+| Restricted | 1 (iziko South African Museum, Fish Collection: 101 records) |
+
+So the notebook keeps 4,071 records of 762 taxa from 36 sources, gives every row its source dataset and licence, so each can be credited, and gives the dataset the strictest licence kept, CC BY-NC 4.0, as the helper advises. A "Restricted" source is a reason to leave its records out, not to ask the AI to look away.
+
+I tested the OBIS part on my own computer; the ODP part runs in the Workspace. Two fields stay by hand, because code does not save them: the **Provider**, and **Manage Access** (the group as Viewer).
+
+What the AI did and what I checked: it wrote the code, read the licences and drafted the description from the data. I checked the licence table, the records left out, and the description before it went on ODP.
+
 ## Metadata on your own dataset
 
 Your dataset page is what others see first. Three fields are worth a minute:
