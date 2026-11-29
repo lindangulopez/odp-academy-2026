@@ -16,6 +16,8 @@ To check it from code, I wrote [`module3_open_workspace.ipynb`](https://github.c
 4. Reads the five layers the dataset describes from this repository and maps them: my place, 23 protected-area zones, and the seamounts, canyons and shelf.
 5. Saves them as one GeoPackage for QGIS. An optional last cell attaches them to the dataset; it stays off until the review is done.
 
+Step by step, with what went wrong and how I fixed it: [Tutorial: from an ODP Workspace to QGIS](module-3-workspace-tutorial.md).
+
 The same layers in QGIS (`QGIS/QGIS-exo3.qgz`, kept local):
 
 ![QGIS: the Wild Coast shelf, canyons and protected areas, with my place off Port St Johns in red](img/module3/qgis_exo3.png)
