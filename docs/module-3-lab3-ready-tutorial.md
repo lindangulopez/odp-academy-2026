@@ -86,7 +86,7 @@ For the Port St Johns canyons, OBIS holds 4,172 records from 37 source datasets,
 So the notebook keeps 4,071 records of 762 taxa from 36 sources, gives every row its source dataset and licence, so each can be credited, and gives the dataset the strictest licence kept, CC BY-NC 4.0, as the helper advises. A "Restricted" source is a reason to leave its records out, not to ask the AI to look away.
 
 ![Map of my place, the Port St Johns canyons, outlined in red, with OBIS records as blue dots: dense in the inshore north-west corner near Port St Johns, sparse offshore](img/module3/obis_records_port_st_johns.png)
-<small>Data: OBIS (obis.org), accessed 29 November 2026; records from Restricted sources left out.</small>
+<small>Map from the notebook, run in my ODP Workspace on 29 November 2026. Data: OBIS (obis.org); records from Restricted sources left out. Axes in degrees, WGS84.</small>
 
 The records crowd the inshore corner near Port St Johns, where line-fish are landed and surveyed; offshore, over the canyons, they thin out. Few records there says more about where people have looked than about what lives there: a count of 0 means "not in this dataset", not "not there".
 
