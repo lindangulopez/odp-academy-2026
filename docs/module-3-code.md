@@ -22,3 +22,7 @@ The same layers in QGIS (`QGIS/QGIS-exo3.qgz`, kept local):
 
 ![QGIS: the Wild Coast shelf, canyons and protected areas, with my place off Port St Johns in red](img/module3/qgis_exo3.png)
 <small>Data: GSFM, GRID-Arendal (CC BY 4.0), Harris et al. 2014; ProtectedSeas Navigator V2 (CC BY 4.0); both via the Ocean Data Platform.</small>
+
+## Pulling your first data (Python)
+
+**29 November 2026.** The course notebook reads and writes ODP data for Tanzania and Unguja. I took the same steps to the Wild Coast and my Lab 2 place, and wrote my Module 2 layers back as one 50-row table: [Tutorial: reading and writing ODP data for my own area](module-3-read-write-tutorial.md). Quiz done.

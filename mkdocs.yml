@@ -65,5 +65,6 @@ nav:
       - "Module 2: ArcGIS Online tutorial": module-2-arcgis-online.md
       - "Module 3: Code": module-3-code.md
       - "Module 3: Workspace tutorial": module-3-workspace-tutorial.md
+      - "Module 3: Read and write tutorial": module-3-read-write-tutorial.md
       - "Module 4: Plan": module-4-plan.md
   - Setup: setup.md
