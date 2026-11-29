@@ -33,6 +33,7 @@ downloads/
 *.tsv
 *.geojson
 *.json
+!codemeta.json
 *.parquet
 *.gpkg
 *.shp
