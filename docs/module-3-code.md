@@ -26,3 +26,7 @@ The same layers in QGIS (`QGIS/QGIS-exo3.qgz`, kept local):
 ## Pulling your first data (Python)
 
 **29 November 2026.** The course notebook reads and writes ODP data for Tanzania and Unguja. I took the same steps to the Wild Coast and my Lab 2 place, and wrote my Module 2 layers back as one 50-row table: [Tutorial: reading and writing ODP data for my own area](module-3-read-write-tutorial.md). Quiz done.
+
+## Lab 3: getting ready
+
+**29 November 2026.** Group 21's shared dataset, *Group 21 - all places*, made and in the group's collection; my own dataset fixed to hold only my place, the Port St Johns canyons; my Module 2 layers on Zenodo, [doi:10.5281/zenodo.24659418](https://doi.org/10.5281/zenodo.24659418). How, and the mistakes on the way: [Tutorial: getting ready for Lab 3](module-3-lab3-ready-tutorial.md).

@@ -66,5 +66,6 @@ nav:
       - "Module 3: Code": module-3-code.md
       - "Module 3: Workspace tutorial": module-3-workspace-tutorial.md
       - "Module 3: Read and write tutorial": module-3-read-write-tutorial.md
+      - "Module 3: Getting ready for Lab 3": module-3-lab3-ready-tutorial.md
       - "Module 4: Plan": module-4-plan.md
   - Setup: setup.md
