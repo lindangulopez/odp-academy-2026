@@ -14,7 +14,7 @@ hide:
     <p class="kicker">ODP Academy · November to December 2026</p>
     <h2>Working with Ocean Data, from the coast I grew up on</h2>
     <p class="dek">My progress in HUB Ocean's course on the Ocean Data Platform, and what one question about the Wild Coast seafloor led to.</p>
-    <p class="byline">Linda Angulo Lopez · updated 22 November 2026</p>
+    <p class="byline">Linda Angulo Lopez · updated 29 November 2026</p>
     <span class="scroll-cue">Scroll to read ↓</span>
   </div>
   <span class="credit">Photo: the Indian Ocean at Margate, KwaZulu-Natal South Coast, by <a href="https://www.flickr.com/photos/65695019@N07/54280264565">Bernard Dupont</a> (CC BY-SA 2.0), via Flickr.</span>
@@ -68,6 +68,13 @@ I split South Africa's mainland coast into four reaches (West, South, Wild Coast
 ### Four open layers
 
 The seamounts, canyons, shelf and slope come from the Seafloor Geomorphic Features Map on ODP, read through its OGC API Features with no key. The code is a [notebook](https://github.com/lindangulopez/odp-academy-2026/blob/main/notebooks/wild_coast_seafloor.ipynb); the method and its limits are on the [exercise page](module-2-wild-coast.md).
+
+</div>
+<div class="step" markdown="1">
+
+### Five layers, one DOI
+
+The layers I derived are a dataset on Zenodo, [doi:10.5281/zenodo.24659418](https://doi.org/10.5281/zenodo.24659418), CC BY 4.0, as their sources: (i) my Lab 2 place, (ii) the 23 protected-area zones of the Wild Coast, (iii) the seamount, canyons and shelf clipped to it. The same dataset is on ODP, in my course group's collection, with the DOI in its citation.
 
 </div>
   </div>
