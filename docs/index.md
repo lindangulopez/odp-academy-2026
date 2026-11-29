@@ -117,6 +117,46 @@ A narrow shelf brings the Agulhas Current and deep water close to the coast, and
 
 <div class="read" markdown="1">
 
+<span class="section-label">Module 3, GeoAI</span>
+
+## What lives in my place?
+
+The seafloor said canyons, not seamounts, but nothing about what lives there. In Module 3 I asked an AI coding agent to bring the first ecological data into ODP for my place.
+
+</div>
+
+<section class="sidecar" markdown="1">
+  <figure class="side-media">
+    <img src="img/module3/obis_records_port_st_johns.png" alt="OBIS records inside my place, the Port St Johns canyons: dense in the inshore north-west corner, sparse offshore">
+    <figcaption>OBIS species records inside my place, the Port St Johns canyons (red), from the notebook run in my ODP Workspace. Data: OBIS (obis.org), 29 November 2026.</figcaption>
+  </figure>
+  <div class="side-text" markdown="1">
+<div class="step" markdown="1">
+
+### An AI helper, with rules
+
+The course gives a helper file for AI assistants: how ODP works, and what the AI must never do, such as ask for my API key. With it, Claude Code wrote a [notebook](https://github.com/lindangulopez/odp-academy-2026/blob/main/notebooks/lab3_ai_helper_obis_species.ipynb) that reads my place from ODP, fetches the OBIS species records inside it, and writes them back to a new ODP dataset with full metadata. I ran it and checked each step.
+
+</div>
+<div class="step" markdown="1">
+
+### 4,071 records, one source left out
+
+OBIS holds 4,172 records inside my place, from 37 source datasets, 1900 to 2026: mostly line-fish, such as groupers, sea breams and tiger sharks, then molluscs and algae. One source, a museum fish collection, is marked Restricted, so its 101 records stay out. The other 4,071, of 762 taxa, are on ODP under the strictest licence among them, CC BY-NC 4.0.
+
+</div>
+<div class="step" markdown="1">
+
+### Where people have looked
+
+The records crowd the inshore corner near Port St Johns and thin out over the canyons. That says more about where people have surveyed than about what lives offshore. How it was done: [Lab 3, step by step](module-3-lab3-ready-tutorial.md).
+
+</div>
+  </div>
+</section>
+
+<div class="read" markdown="1">
+
 ## Let's talk
 
 I am at my best where ecology, data and people meet: a partnership to build, a data system to put right, a landscape to model with the people who live in it. Does your team have one of those? Let's meet.
