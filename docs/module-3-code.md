@@ -3,3 +3,20 @@
 **Opens Thursday 26 November 2026.**
 
 Ready-made notebooks in an ODP Workspace, in Python or R. Alongside the lessons I want to test how an ODP notebook can be versioned, cited and archived, so that an analysis made on the platform can be found and rerun later.
+
+## Open your Workspace
+
+**29 November 2026.** The Small Workspace opened, after my access request came through.
+
+To check it from code, I wrote [`module3_open_workspace.ipynb`](https://github.com/lindangulopez/odp-academy-2026/blob/main/notebooks/module3_open_workspace.ipynb). It runs from any Workspace folder, and it does five things:
+
+1. Checks that this is the Small environment, with `odp-sdk` and `pyarrow` already installed (nothing to `pip install`).
+2. Signs in to ODP with no API key, as a Workspace allows.
+3. Opens my Module 2 dataset, [*Wild Coast seafloor and protected areas (Group 21 - Linda)*](https://app.hubocean.earth/catalog/dataset/363b2cc8-dcac-4ef8-aed0-44464d365eee), and lists its files and table. It has none yet, and it is in review by the HUB Ocean admins.
+4. Reads the five layers the dataset describes from this repository and maps them: my place, 23 protected-area zones, and the seamounts, canyons and shelf.
+5. Saves them as one GeoPackage for QGIS. An optional last cell attaches them to the dataset; it stays off until the review is done.
+
+The same layers in QGIS (`QGIS/QGIS-exo3.qgz`, kept local):
+
+![QGIS: the Wild Coast shelf, canyons and protected areas, with my place off Port St Johns in red](img/module3/qgis_exo3.png)
+<small>Data: GSFM, GRID-Arendal (CC BY 4.0), Harris et al. 2014; ProtectedSeas Navigator V2 (CC BY 4.0); both via the Ocean Data Platform.</small>
