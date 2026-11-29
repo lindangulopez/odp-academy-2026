@@ -87,7 +87,7 @@ So the notebook keeps 4,071 records of 762 taxa from 36 sources, gives every row
 
 I tested the OBIS part on my own computer; the ODP part runs in the Workspace. Two fields stay by hand, because code does not save them: the **Provider**, and **Manage Access** (the group as Viewer).
 
-What the AI did and what I checked: it wrote the code, read the licences and drafted the description from the data. I checked the licence table, the records left out, and the description before it went on ODP.
+What the AI did: it wrote the code, read the licences and drafts the description from the data. What stays yours: check the licence table, the records left out, and the printed description before they go on ODP, then the dataset page after.
 
 ## Metadata on your own dataset
 
