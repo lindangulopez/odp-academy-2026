@@ -11,6 +11,14 @@
       "familyName": "Angulo Lopez"
     }
   ],
+  "license": "https://spdx.org/licenses/MIT",
+  "copyrightHolder": {
+    "type": "Person",
+    "id": "https://orcid.org/0009-0009-5689-7148",
+    "givenName": "Linda",
+    "familyName": "Angulo Lopez"
+  },
+  "copyrightYear": 2026,
   "codeRepository": "https://github.com/lindangulopez/odp-academy-2026",
   "url": "https://lindangulopez.github.io/odp-academy-2026/",
   "issueTracker": "https://github.com/lindangulopez/odp-academy-2026/issues",
