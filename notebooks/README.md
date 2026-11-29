@@ -1,5 +1,13 @@
 # Notebooks
 
+## `module3_open_workspace.ipynb`
+
+Module 3, *Open your Workspace*: checks a Small ODP Workspace, signs in without a key, opens my Module 2 dataset (`363b2cc8-dcac-4ef8-aed0-44464d365eee`), maps its five layers and saves them as `wild_coast_module3.gpkg` for QGIS.
+
+### Run it in an ODP Workspace
+
+Upload the notebook to any folder in the Workspace (I use `2026_11_test`), open it and run the cells in order. The layers are read from `layers/` next to the notebook if that folder exists, otherwise from this repository on GitHub. Do not `pip install odp-sdk` or `pyarrow` in a Workspace. The upload to ODP (last cell) is off by default.
+
 ## `wild_coast_seafloor.ipynb`
 
 The Module 2 exercise: what the Wild Coast's seafloor has instead of seamounts, compared with South Africa's other coasts. Helper functions are in `wild_coast_analysis.py`.
