@@ -110,10 +110,28 @@ A narrow shelf brings the Agulhas Current and deep water close to the coast, and
   </div>
 </section>
 
-<figure class="wide bleed">
-  <img src="img/lab2/qgis_exo2_view.png" alt="QGIS view of the Lab 2 project: the Port St Johns canyons just south of the Pondoland MPA, with the Hluleka and Dwesa-Cwebe MPAs">
-  <figcaption>Lab 2, <em>Map my place</em>: the two shelf-incising canyons off Port St Johns (filled orange) inside my place (yellow), just south of the Pondoland Marine Protected Area (green). Data: GSFM canyons, GRID-Arendal (CC BY 4.0); ProtectedSeas Navigator V2 (CC BY 4.0), via ODP; basemap © OpenStreetMap contributors.</figcaption>
-</figure>
+<section class="sidecar" markdown="1">
+  <figure class="side-media">
+    <img src="img/lab2/qgis_exo2_view.png" alt="QGIS view of the Lab 2 project: the Port St Johns canyons just south of the Pondoland MPA, with the Hluleka and Dwesa-Cwebe MPAs">
+    <figcaption>The two shelf-incising canyons off Port St Johns (orange) inside my place (yellow), just south of the Pondoland Marine Protected Area (green). Data: GSFM canyons, GRID-Arendal (CC BY 4.0); ProtectedSeas Navigator V2 (CC BY 4.0), via ODP; basemap © OpenStreetMap contributors.</figcaption>
+  </figure>
+  <div class="side-text" markdown="1">
+<div class="step" markdown="1">
+
+### Lab 2: Map my place
+
+For the course's Lab 2, I drew my place where the exercise pointed: **Port St Johns canyons**, about 50 km across. Why: two submarine canyons cut the narrow shelf within 8 km of the shore here, near the coast where I grew up.
+
+</div>
+<div class="step" markdown="1">
+
+### Just outside the MPA
+
+The two canyons that come closest to the Wild Coast's shore lie just south of the Pondoland Marine Protected Area. Only 7% of one is inside it, and none of the other. Details on the [Module 2 page](module-2-gis.md#lab-2-port-st-johns-canyons).
+
+</div>
+  </div>
+</section>
 
 <div class="read" markdown="1">
 
@@ -125,7 +143,7 @@ The seafloor said canyons, not seamounts, but nothing about what lives there. In
 
 </div>
 
-<section class="sidecar" markdown="1">
+<section class="sidecar flip" markdown="1">
   <figure class="side-media">
     <img src="img/module3/obis_records_port_st_johns.png" alt="OBIS records inside my place, the Port St Johns canyons: dense in the inshore north-west corner, sparse offshore">
     <figcaption>OBIS species records inside my place, the Port St Johns canyons (red), from the notebook run in my ODP Workspace. Data: OBIS (obis.org), 29 November 2026.</figcaption>
