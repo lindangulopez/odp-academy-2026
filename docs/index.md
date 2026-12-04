@@ -215,8 +215,8 @@ The global seafloor data flags the canyons but says nothing about the fish. So I
 
 <section class="sidecar flip" markdown="1">
   <figure class="side-media">
-    <img src="img/module4/sardine_run_coast_overlays.jpg" alt="Two map panels of the Sardine Run Coast project in SeaSketch: Richards Bay to Scottburgh above, Port Shepstone to Coffee Bay below, with the shelf, canyons, coast points, Wild Coast MPAs, ecologically significant areas and sardine observations">
-    <figcaption>My <a href="https://www.seasketch.org/sardine-run-coast/app">Sardine Run Coast</a> project, in two panels: Richards Bay to Scottburgh (top), Port Shepstone to Coffee Bay (bottom). Shelf and canyons (blue), coast points every 10 km (purple dots), Wild Coast MPAs (green), ecologically significant areas (mauve), sardine observations (orange squares). Data: GSFM, GRID-Arendal; ProtectedSeas Navigator V2; both CC BY 4.0, via ODP; Convention on Biological Diversity; iNaturalist; basemap © Mapbox, © OpenStreetMap contributors.</figcaption>
+    <img src="img/module4/sardine_run_coast_overlays.jpg" alt="The Sardine Run Coast project in SeaSketch, Port Shepstone to Coffee Bay: the shelf, canyons, coast points, Wild Coast MPAs, an ecologically significant area over the canyons, and sardine observations">
+    <figcaption>My <a href="https://www.seasketch.org/sardine-run-coast/app">Sardine Run Coast</a> project, from Port Shepstone to Coffee Bay. Shelf and canyons (blue), coast points every 10 km (purple dots), Wild Coast MPAs (green), ecologically significant areas (mauve), sardine observations (orange squares). Data: GSFM, GRID-Arendal; ProtectedSeas Navigator V2; both CC BY 4.0, via ODP; Convention on Biological Diversity; iNaturalist; basemap © Mapbox, © OpenStreetMap contributors.</figcaption>
   </figure>
   <div class="side-text" markdown="1">
 <div class="step" markdown="1">
