@@ -207,7 +207,7 @@ Drawn zoomed out, with no grid or coordinate input, the sketch came to about 552
 
 ### Next: the sardines
 
-The global seafloor data flags the canyons but says nothing about the fish. My next step is a SeaSketch project of my own, built around the sardine run, with species records and sea temperature from ODP. The plan is on the [Module 4 page](module-4-plan.md#next-a-sardine-run-project).
+The global seafloor data flags the canyons but says nothing about the fish. So I built a SeaSketch project of my own, [Sardine Run Coast](https://www.seasketch.org/sardine-run-coast/app), live since 4 December. Next come the data layers: species records and sea temperature from ODP. The plan is on the [Module 4 page](module-4-plan.md#next-a-sardine-run-project).
 
 </div>
   </div>

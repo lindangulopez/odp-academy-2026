@@ -8,6 +8,10 @@ Marine spatial planning in SeaSketch, with data from ODP.
 - [x] Lab 4: Our proposals, posted in "Group 21 Proposals"
 - [x] Final Remarks
 - [ ] Optional: build your own project, as a [sardine run project](#next-a-sardine-run-project)
+    - [x] Create your own project: [Sardine Run Coast](https://www.seasketch.org/sardine-run-coast/app), 4 December
+    - [ ] Add data layers
+    - [ ] Add a sketch class
+    - [ ] Reports
 - [ ] Closing webinar, Thursday 10 December, 12:00 EAT (10:00 Paris)
 
 ## Lab 4: Pondoland to Durban, the sardine run coast
@@ -59,6 +63,12 @@ The AI-assisted GIS gets one short paragraph in the methods, with an AI-use stat
 
 ## Next: a sardine run project
 
+<img src="../img/module4/sardine-run-coast-logo.png" alt="Sardine Run Coast logo: a shoal of sardines moving north-east along a narrow shelf" width="128" align="right">
+
+**The project is live: [Sardine Run Coast](https://www.seasketch.org/sardine-run-coast/app).**
+
+Two things I learned setting it up: (i) the map extent is easier to draw after zooming out in the small settings map; (ii) Mapbox's `satellite-v9` style failed with an error about missing `seasketch:interactivity_settings`, so I uploaded a style of my own with Sentinel-2 cloudless 2024 imagery from EOX (CC BY-NC-SA 4.0) and an empty `metadata` block.
+
 The four optional lessons of Module 4 show how to build a SeaSketch project of one's own: (i) create the project, (ii) add data layers, (iii) add a sketch class, (iv) set up reports. I will use them to ask what my Lab 4 area leaves open: **where along this coast do the sardines, and the animals that follow them, actually occur, and how much of that is protected?**
 
 The sardine run is the winter movement of sardine (*Sardinops sagax*) up South Africa's east coast, from the Eastern Cape into KwaZulu-Natal, usually between June and July. It follows a band of cooler water close inshore, which is possible here because the shelf is so narrow. Dolphins, sharks, gannets and beach-seine netters follow it.
@@ -69,7 +79,7 @@ What I am not claiming: this is a screening exercise with open data, not a stock
 
 **Before the webinar (5 to 9 December): the project and its layers.**
 
-- Create a SeaSketch project, *Sardine run coast*, with South Africa's EEZ as its planning area. Sketches beyond the EEZ are cut off, which settles the high-seas question for this project.
+- Create a SeaSketch project, *Sardine run coast*, with South Africa's EEZ as its planning area. Done on 4 December: [Sardine Run Coast](https://www.seasketch.org/sardine-run-coast/app), public, with an About page and eight interface languages, Zulu among them. Sketches beyond the EEZ are cut off, which settles the high-seas question for this project.
 - Layers: (i) my Lab 4 sketch, exported as GeoJSON; (ii) my Lab 2 place and the Group 21 places; (iii) ProtectedSeas, filtered to South Africa; (iv) the canyons and shelf from my [Zenodo dataset](https://doi.org/10.5281/zenodo.24659418); (v) OBIS records of sardine and of three followers, common dolphin (*Delphinus delphis*), Cape gannet (*Morus capensis*) and bronze whaler shark (*Carcharhinus brachyurus*), fetched with the [Lab 3 notebook](module-3-lab3-ready-tutorial.md) adapted to these species and written to ODP.
 - Each layer's source and licence in its description.
 - Deliverables: the project link, five layers published, the OBIS sardine dataset on ODP.
