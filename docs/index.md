@@ -223,7 +223,7 @@ The global seafloor data flags the canyons but says nothing about the fish. So I
 
 ### Sardine Run Coast
 
-My own SeaSketch project, live since 4 December. Five layers come from my course work: the shelf, canyons, seamounts, coast points with shelf width, and the Wild Coast MPAs. Two more come from the SeaSketch data library: ecologically significant areas and sardine observations.
+My own SeaSketch project, live since 4 December. Five layers come from my course work: the shelf, canyons, seamounts, coast points with shelf width, and the Wild Coast MPAs. Two more come from the SeaSketch data library: ecologically significant areas and sardine observations. A sketch class, *Sardine Run Zone*, lets anyone propose a restricted, controlled or seasonal zone, clipped to South Africa's waters.
 
 </div>
 <div class="step" markdown="1">

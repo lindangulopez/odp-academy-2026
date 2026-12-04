@@ -9,9 +9,9 @@ Marine spatial planning in SeaSketch, with data from ODP.
 - [x] Final Remarks
 - [ ] Optional: build your own project, as a [sardine run project](#next-a-sardine-run-project)
     - [x] Create your own project: [Sardine Run Coast](https://www.seasketch.org/sardine-run-coast/app), 4 December
-    - [ ] Add data layers
-    - [ ] Add a sketch class
-    - [ ] Reports
+    - [x] Add data layers: five of my own with metadata, two from the SeaSketch data library, 4 December
+    - [x] Add a sketch class: *Sardine Run Zone*, with skip logic, clipped to South Africa's EEZ, 4 December
+    - [ ] Reports: not working yet, see [what got in the way](#what-got-in-the-way)
 - [ ] Closing webinar, Thursday 10 December, 12:00 EAT (10:00 Paris)
 
 ## Lab 4: Pondoland to Durban, the sardine run coast
@@ -69,6 +69,20 @@ The AI-assisted GIS gets one short paragraph in the methods, with an AI-use stat
 
 Two things I learned setting it up: (i) the map extent is easier to draw after zooming out in the small settings map; (ii) Mapbox's `satellite-v9` style failed with an error about missing `seasketch:interactivity_settings`, so I uploaded a style of my own with Sentinel-2 cloudless 2024 imagery from EOX (CC BY-NC-SA 4.0) and an empty `metadata` block.
 
+### What is in it, 4 December
+
+- **Layers.** Five of my own, uploaded as GeoJSON with source, licence and limits in their metadata: canyons, shelf, seamounts, coast points with shelf width, and the 23 Wild Coast MPA zones. Two from the SeaSketch data library: Ecologically or Biologically Significant Areas (CBD) and sardine observations (iNaturalist).
+- **Geography.** South Africa's EEZ and territorial sea, from MarineRegions. Sketches are clipped to them, so land and the high seas are cut off.
+- **Sketch class, *Sardine Run Zone*.** Fields for why here, protection level (restricted, controlled or seasonal), which months (only for seasonal zones), what fishing stays allowed (only when the zone is not restricted), anchoring, tourism, what it protects, who should be consulted, and the sketcher's knowledge of the place.
+- **First finding.** An EBSA covers the shelf edge from Port Shepstone to below Port St Johns, including the two canyons the Pondoland MPA leaves out.
+
+### What got in the way
+
+- **Colour by protection level.** The style reads the field with a Mapbox `case` expression, and test sketches stay grey: the style is not finding the stored answer yet. Next: label the field's raw value on the map to see whether SeaSketch stores the option's label or its value.
+- **Report.** Not working yet. The cards I want: size, and overlap with the Wild Coast MPAs, canyons, EBSAs and shelf, so that each proposal shows how much canyon or EBSA lies outside existing protection.
+- **The iNaturalist layer** calls *Sardinops sagax* "Pacific Sardine", a confusing name on this coast, and shows observation effort, not where sardines are. The OBIS records are still to come.
+- **My own error.** The shelf layer's `area_km2` holds the area of the global polygon before clipping. To fix in the notebook.
+
 The four optional lessons of Module 4 show how to build a SeaSketch project of one's own: (i) create the project, (ii) add data layers, (iii) add a sketch class, (iv) set up reports. I will use them to ask what my Lab 4 area leaves open: **where along this coast do the sardines, and the animals that follow them, actually occur, and how much of that is protected?**
 
 The sardine run is the winter movement of sardine (*Sardinops sagax*) up South Africa's east coast, from the Eastern Cape into KwaZulu-Natal, usually between June and July. It follows a band of cooler water close inshore, which is possible here because the shelf is so narrow. Dolphins, sharks, gannets and beach-seine netters follow it.
@@ -82,7 +96,7 @@ What I am not claiming: this is a screening exercise with open data, not a stock
 - Create a SeaSketch project, *Sardine run coast*, with South Africa's EEZ as its planning area. Done on 4 December: [Sardine Run Coast](https://www.seasketch.org/sardine-run-coast/app), public, with an About page and eight interface languages, Zulu among them. Sketches beyond the EEZ are cut off, which settles the high-seas question for this project.
 - Layers: (i) my Lab 4 sketch, exported as GeoJSON; (ii) my Lab 2 place and the Group 21 places; (iii) ProtectedSeas, filtered to South Africa; (iv) the canyons and shelf from my [Zenodo dataset](https://doi.org/10.5281/zenodo.24659418); (v) OBIS records of sardine and of three followers, common dolphin (*Delphinus delphis*), Cape gannet (*Morus capensis*) and bronze whaler shark (*Carcharhinus brachyurus*), fetched with the [Lab 3 notebook](module-3-lab3-ready-tutorial.md) adapted to these species and written to ODP.
 - Each layer's source and licence in its description.
-- Deliverables: the project link, five layers published, the OBIS sardine dataset on ODP.
+- Deliverables: the project link (done), five layers published (done, plus two from the library), the OBIS sardine dataset on ODP (to do).
 
 **Before the course closes (10 to 18 December): sketch class and report.**
 
