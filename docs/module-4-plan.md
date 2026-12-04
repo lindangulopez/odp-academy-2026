@@ -11,7 +11,7 @@ Marine spatial planning in SeaSketch, with data from ODP.
     - [x] Create your own project: [Sardine Run Coast](https://www.seasketch.org/sardine-run-coast/app), 4 December
     - [x] Add data layers: five of my own with metadata, two from the SeaSketch data library, 4 December
     - [x] Add a sketch class: *Sardine Run Zone*, with skip logic, clipped to South Africa's EEZ, 4 December
-    - [ ] Reports: not working yet, see [what got in the way](#what-got-in-the-way)
+    - [x] Reports: the Size card works. A test zone off the KwaZulu-Natal South Coast is 12,456 km², 1.2% of South Africa's EEZ, of which 3,756 km² in the territorial sea and none in the high seas. Overlap cards are next, see [what got in the way](#what-got-in-the-way)
 - [ ] Closing webinar, Thursday 10 December, 12:00 EAT (10:00 Paris)
 
 ## Lab 4: Pondoland to Durban, the sardine run coast
@@ -79,7 +79,7 @@ Two things I learned setting it up: (i) the map extent is easier to draw after z
 ### What got in the way
 
 - **Colour by protection level.** The style reads the field with a Mapbox `case` expression, and test sketches stay grey: the style is not finding the stored answer yet. Next: label the field's raw value on the map to see whether SeaSketch stores the option's label or its value.
-- **Report.** Not working yet. The cards I want: size, and overlap with the Wild Coast MPAs, canyons, EBSAs and shelf, so that each proposal shows how much canyon or EBSA lies outside existing protection.
+- **Report.** The Size card works; the overlap cards are still to build. The cards I want: size, and overlap with the Wild Coast MPAs, canyons, EBSAs and shelf, so that each proposal shows how much canyon or EBSA lies outside existing protection.
 - **The iNaturalist layer** calls *Sardinops sagax* "Pacific Sardine", a confusing name on this coast, and shows observation effort, not where sardines are. The OBIS records are still to come.
 - **My own error.** The shelf layer's `area_km2` holds the area of the global polygon before clipping. To fix in the notebook.
 
