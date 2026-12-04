@@ -264,7 +264,7 @@ I am at my best where ecology, data and people meet: a partnership to build, a d
 
 ## Five steps to the certificate
 
-There is a certificate for each module, and one for the whole course if all four modules are done by **Friday 18 December**. The dates and the closing webinar are on [Learning path](learning-path.md).
+**Course completed on 4 December 2026.** There is a certificate for each module, and one for the whole course if all four modules are done by **Friday 18 December**. The dates and the closing webinar are on [Learning path](learning-path.md).
 
 </div>
 
@@ -312,7 +312,7 @@ Notebooks in an ODP Workspace, Python and R, Lab 3: Our places together.
 
 Marine spatial planning in SeaSketch, Lab 4: Our proposals.
 
-<span class="badge">Lab 4 posted 4 Dec</span>
+<span class="badge">Done, course completed 4 Dec</span>
 </div>
 </div>
 

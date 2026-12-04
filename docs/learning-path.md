@@ -8,7 +8,7 @@ The course runs from 12 November to 18 December 2026, 2 to 4 hours a week. A new
 | **Thu 12 Nov** | Opening webinar | Timeline, groups and how ODP works | Watched |
 | **Sun 22 Nov** | Module 2: GIS (opened Thu 19 Nov) | All eight lessons, [the Wild Coast exercise](module-2-wild-coast.md) and Lab 2 | **Module 2 certificate, 22 Nov** |
 | **Sun 29 Nov** | Module 3: Code (opened Thu 26 Nov) | The Workspace, the Python and R notebooks, Lab 3 and the AI-helper lesson | **Module 3 certificate, 29 Nov** |
-| **3 Dec to 9 Dec** | Module 4: Plan opens Thu 3 Dec | Module 4 in SeaSketch | Module 4 certificate |
+| **Fri 4 Dec** | Module 4: Plan (opened Thu 3 Dec) | Lab 4 and my own SeaSketch project | **Course completed, 4 Dec** |
 | **Thu 10 Dec** | Closing webinar, 10:00-11:30 Paris | Watch the recording if I can't attend | Watched |
 | **By Fri 18 Dec** | Course closes | Anything left | Full course certificate |
 | **24 Dec to 3 Jan** | After the course | [A Zenodo article](#after-the-course-a-zenodo-article) | A DOI |
@@ -18,6 +18,12 @@ The course runs from 12 November to 18 December 2026, 2 to 4 hours a week. A new
 <div class="story" markdown="1">
 
 <div class="timeline" markdown="1">
+<div class="entry" markdown="1">
+<span class="date">4 December 2026</span>
+
+**Course completed.** Module 4 in SeaSketch: Lab 4 posted, *Pondoland to Durban: the sardine run coast*, and my own project, [Sardine Run Coast](https://www.seasketch.org/sardine-run-coast/app), with seven layers, a sketch class and South Africa's EEZ. Still to come: the closing webinar on Thursday 10 December, then a deeper dive over the holidays, the sardine records from OBIS, a working report, and the [Zenodo article](#after-the-course-a-zenodo-article). See the [Module 4 page](module-4-plan.md).
+
+</div>
 <div class="entry" markdown="1">
 <span class="date">29 November 2026, night</span>
 **Module 3 done**, certificate issued by HUB Ocean. A Small Workspace, the read-and-write notebooks in Python and R, Lab 3 with Group 21's shared dataset, and the optional AI-helper lesson: 4,071 OBIS species records for my place written to ODP with full metadata. Three tutorials on the [Module 3 page](module-3-code.md). My Module 2 layers are now a dataset on Zenodo, [doi:10.5281/zenodo.24659418](https://doi.org/10.5281/zenodo.24659418).

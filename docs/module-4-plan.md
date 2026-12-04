@@ -1,6 +1,6 @@
 # Module 4: Plan
 
-**Opened Thursday 3 December 2026. Lab 4 posted 4 December.**
+**Opened Thursday 3 December 2026. Done 4 December: the course is complete.** Next, a deeper dive over the holidays.
 
 Marine spatial planning in SeaSketch, with data from ODP.
 
