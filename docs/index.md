@@ -213,6 +213,36 @@ The global seafloor data flags the canyons but says nothing about the fish. So I
   </div>
 </section>
 
+<section class="sidecar flip" markdown="1">
+  <figure class="side-media">
+    <img src="img/module4/sardine_run_coast_overlays.jpg" alt="Two map panels of the Sardine Run Coast project in SeaSketch: Richards Bay to Scottburgh above, Port Shepstone to Coffee Bay below, with the shelf, canyons, coast points, Wild Coast MPAs, ecologically significant areas and sardine observations">
+    <figcaption>My <a href="https://www.seasketch.org/sardine-run-coast/app">Sardine Run Coast</a> project, in two panels: Richards Bay to Scottburgh (top), Port Shepstone to Coffee Bay (bottom). Shelf and canyons (blue), coast points every 10 km (purple dots), Wild Coast MPAs (green), ecologically significant areas (mauve), sardine observations (orange squares). Data: GSFM, GRID-Arendal; ProtectedSeas Navigator V2; both CC BY 4.0, via ODP; Convention on Biological Diversity; iNaturalist; basemap © Mapbox, © OpenStreetMap contributors.</figcaption>
+  </figure>
+  <div class="side-text" markdown="1">
+<div class="step" markdown="1">
+
+### Sardine Run Coast
+
+My own SeaSketch project, live since 4 December. Five layers come from my course work: the shelf, canyons, seamounts, coast points with shelf width, and the Wild Coast MPAs. Two more come from the SeaSketch data library: ecologically significant areas and sardine observations.
+
+</div>
+<div class="step" markdown="1">
+
+### Significant, but not protected
+
+On the map, an Ecologically or Biologically Significant Area runs along the shelf edge from Port Shepstone to below Port St Johns, and it covers the two canyons that the Pondoland MPA leaves out. The Convention on Biological Diversity already flags the area my Lab 2 question pointed to.
+
+</div>
+<div class="step" markdown="1">
+
+### Few sardines on record
+
+The sardine layer, from iNaturalist, shows only a few grid cells, near Scottburgh and on the northern Pondoland coast. As the layer itself warns, that shows where people have observed, not where sardines are. Next: the OBIS records, for the sardine and the animals that follow it.
+
+</div>
+  </div>
+</section>
+
 <div class="read" markdown="1">
 
 ## Let's talk
