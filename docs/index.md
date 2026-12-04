@@ -14,7 +14,7 @@ hide:
     <p class="kicker">ODP Academy · November to December 2026</p>
     <h2>Working with Ocean Data, from the coast I grew up on</h2>
     <p class="dek">My progress in HUB Ocean's course on the Ocean Data Platform, and what one question about the Wild Coast seafloor led to.</p>
-    <p class="byline">Linda Angulo Lopez · updated 29 November 2026</p>
+    <p class="byline">Linda Angulo Lopez · updated 4 December 2026</p>
     <span class="scroll-cue">Scroll to read ↓</span>
   </div>
   <span class="credit">Photo: the Indian Ocean at Margate, KwaZulu-Natal South Coast, by <a href="https://www.flickr.com/photos/65695019@N07/54280264565">Bernard Dupont</a> (CC BY-SA 2.0), via Flickr.</span>
@@ -175,6 +175,46 @@ The records crowd the inshore corner near Port St Johns and thin out over the ca
 
 <div class="read" markdown="1">
 
+<span class="section-label">Module 4, Plan</span>
+
+## From two canyons to the sardine run coast
+
+Module 4 asked for one area we would propose for protection, sketched in the course's SeaSketch project and shared with our group. I started from my Lab 2 place and ended with a much larger question.
+
+</div>
+
+<section class="sidecar" markdown="1">
+  <figure class="side-media">
+    <img src="img/module4/lab4_sardine_run_coast.jpg" alt="My Lab 4 sketch in SeaSketch: a large proposed area from the Pondoland MPA past Durban and far out to sea, over ecologically significant areas and seamounts">
+    <figcaption>My Lab 4 sketch, <em>Pondoland to Durban: the sardine run coast</em> (yellow), with the course places (orange), ecologically significant areas (purple) and seamounts (red). Data: Convention on Biological Diversity; Yesson et al. (2011); InterRidge; WIO Intro 2026 participants, via ODP (CC BY 4.0); basemap © Mapbox, © OpenStreetMap contributors.</figcaption>
+  </figure>
+  <div class="side-text" markdown="1">
+<div class="step" markdown="1">
+
+### Lab 4: Our proposals
+
+My sketch runs from the Pondoland Marine Protected Area past Durban and out to the deep sea. Why: this coast has South Africa's narrowest shelf, with canyons cutting close to shore, and the sardine run passes along it every winter. I would protect it as one connected area, with controlled zones that keep local fishers' access.
+
+</div>
+<div class="step" markdown="1">
+
+### About the size of France
+
+Drawn zoomed out, with no grid or coordinate input, the sketch came to about 552,000 km². Part of it probably lies beyond South Africa's 200-nautical-mile zone, in the high seas, where no single country can declare an MPA. I kept it, because the scale is the question: protect the whole system, or its pieces?
+
+</div>
+<div class="step" markdown="1">
+
+### Next: the sardines
+
+The global seafloor data flags the canyons but says nothing about the fish. My next step is a SeaSketch project of my own, built around the sardine run, with species records and sea temperature from ODP. The plan is on the [Module 4 page](module-4-plan.md#next-a-sardine-run-project).
+
+</div>
+  </div>
+</section>
+
+<div class="read" markdown="1">
+
 ## Let's talk
 
 I am at my best where ecology, data and people meet: a partnership to build, a data system to put right, a landscape to model with the people who live in it. Does your team have one of those? Let's meet.
@@ -235,14 +275,14 @@ Notebooks in an ODP Workspace, Python and R, Lab 3: Our places together.
 
 <span class="badge">Done, certificate 29 Nov</span>
 </div>
-<div class="card next" markdown="1">
+<div class="card done" markdown="1">
 <span class="when">Thu 3 Dec</span>
 
 #### [4. Plan](module-4-plan.md)
 
-Marine spatial planning in SeaSketch.
+Marine spatial planning in SeaSketch, Lab 4: Our proposals.
 
-<span class="badge">Opens Thu 3 Dec</span>
+<span class="badge">Lab 4 posted 4 Dec</span>
 </div>
 </div>
 

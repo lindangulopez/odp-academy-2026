@@ -1,8 +1,32 @@
 # Module 4: Plan
 
-**Opens Thursday 3 December 2026.**
+**Opened Thursday 3 December 2026. Lab 4 posted 4 December.**
 
 Marine spatial planning in SeaSketch, with data from ODP.
+
+- [x] Welcome to Plan: the 6-minute introduction to SeaSketch
+- [x] Lab 4: Our proposals, posted in "Group 21 Proposals"
+- [x] Final Remarks
+- [ ] Optional: build your own project, as a [sardine run project](#next-a-sardine-run-project)
+- [ ] Closing webinar, Thursday 10 December, 12:00 EAT (10:00 Paris)
+
+## Lab 4: Pondoland to Durban, the sardine run coast
+
+![My Lab 4 sketch in SeaSketch, from the Pondoland MPA past Durban and far out to sea](img/module4/lab4_sardine_run_coast.jpg)
+<small>My sketch (yellow), with the course places (orange), ecologically significant areas (purple) and seamounts (red). Data: Convention on Biological Diversity; Yesson et al. (2011); InterRidge; WIO Intro 2026 participants, via ODP (CC BY 4.0); basemap © Mapbox, © OpenStreetMap contributors.</small>
+
+The lab: sketch one area you would propose for protection in the course's SeaSketch project, give it a name and a line on why, and share it in your group's forum topic.
+
+- **Name:** Pondoland to Durban: the sardine run coast
+- **Why here?** This coast has South Africa's narrowest shelf, with canyons cutting close to shore, and the sardine run passes along it every winter. I'd protect it as one connected area, from the Pondoland MPA to Durban and out to the deep sea, with controlled zones that keep local fishers' access.
+- **Size:** about 552,000 km², nearest port Durban.
+- **Map view:** [SeaSketch bookmark](https://www.seasketch.org/wiomsa-hubocean-2026/bookmarks/9450ace4-3dec-4cf4-9095-35b0c0551d93)
+
+I meant to draw a box of about 50 by 50 km over the two canyons off Port St Johns, my [Lab 2 place](module-2-gis.md#lab-2-port-st-johns-canyons). SeaSketch has no grid and no coordinate input, and drawn zoomed out the area grew to about the size of France. I kept it, because the scale raises the question I want to discuss: protect a whole system, which needs national MPAs and the High Seas Treaty (BBNJ) to work together, or its pieces, starting with the canyons at Pondoland's edge? Part of the area probably lies beyond South Africa's 200-nautical-mile zone.
+
+What I am not claiming: the seafloor data I used is global, at about 1 km resolution, so it flags the canyons but says nothing about what lives in them.
+
+For anyone doing Lab 4: zoom in before you draw, and check the size under *View Attributes* before you post.
 
 ## How I will position the Wild Coast study
 
@@ -33,8 +57,49 @@ The AI-assisted GIS gets one short paragraph in the methods, with an AI-use stat
 - *Canyons at the edge of protection: an open-data screening of the Wild Coast seafloor, South Africa*
 - *No seamounts, but canyons: what open global data say about the Wild Coast and the Pondoland MPA*
 
-### In Module 4
+## Next: a sardine run project
 
-If SeaSketch allows it, I will sketch the extended boundary there and compare it with the current Pondoland zones: the planning version of the question.
+The four optional lessons of Module 4 show how to build a SeaSketch project of one's own: (i) create the project, (ii) add data layers, (iii) add a sketch class, (iv) set up reports. I will use them to ask what my Lab 4 area leaves open: **where along this coast do the sardines, and the animals that follow them, actually occur, and how much of that is protected?**
+
+The sardine run is the winter movement of sardine (*Sardinops sagax*) up South Africa's east coast, from the Eastern Cape into KwaZulu-Natal, usually between June and July. It follows a band of cooler water close inshore, which is possible here because the shelf is so narrow. Dolphins, sharks, gannets and beach-seine netters follow it.
+
+What I am not claiming: this is a screening exercise with open data, not a stock assessment. The KwaZulu-Natal Sharks Board and the fisheries department monitor the run; their reports come first.
+
+### Plan, by period
+
+**Before the webinar (5 to 9 December): the project and its layers.**
+
+- Create a SeaSketch project, *Sardine run coast*, with South Africa's EEZ as its planning area. Sketches beyond the EEZ are cut off, which settles the high-seas question for this project.
+- Layers: (i) my Lab 4 sketch, exported as GeoJSON; (ii) my Lab 2 place and the Group 21 places; (iii) ProtectedSeas, filtered to South Africa; (iv) the canyons and shelf from my [Zenodo dataset](https://doi.org/10.5281/zenodo.24659418); (v) OBIS records of sardine and of three followers, common dolphin (*Delphinus delphis*), Cape gannet (*Morus capensis*) and bronze whaler shark (*Carcharhinus brachyurus*), fetched with the [Lab 3 notebook](module-3-lab3-ready-tutorial.md) adapted to these species and written to ODP.
+- Each layer's source and licence in its description.
+- Deliverables: the project link, five layers published, the OBIS sardine dataset on ODP.
+
+**Before the course closes (10 to 18 December): sketch class and report.**
+
+- A sketch class, *Sardine run zone*, with fields for: protection level (controlled or restricted); allowed fishing, with beach-seine netting as its own choice; season (all year, or June to August only); and, with skip logic, the communities consulted.
+- A report that measures, for any sketch: area, overlap with existing MPAs, canyons and shelf inside it, and the number of sardine and follower records.
+- Test it on my Lab 4 sketch and on a smaller canyon box off Port St Johns, and compare the two.
+- Deliverables: a working report, a screenshot, and the project link posted in "Group 21 Proposals".
+
+**Over the holidays (19 December to January): the analysis.**
+
+- A notebook that adds sea surface temperature for June and July (Copernicus Marine, if it is on ODP or readable from it) and plots the sardine records by month and by distance along the coast, against shelf width from Module 2.
+- A short section on sardines in the [Zenodo article](learning-path.md#after-the-course-a-zenodo-article), or a separate dataset with its own DOI, and the code archived in Software Heritage with a SWHID.
+- Deliverables: the notebook, the dataset DOI, the SWHID.
+
+### Risks, and what I will do about them
+
+- **OBIS records are sparse and follow survey effort**, as Lab 3 showed for my place. Measure: report records as presence only, with the number of source datasets, and map where people have looked, not only what they found.
+- **The run is seasonal and varies from year to year.** Measure: group records by month and year, and never read one year as typical.
+- **Licences differ**, some OBIS sources are CC BY-NC 4.0. Measure: publish under the strictest licence among the sources, as in Lab 3.
+- **Time.** This runs alongside my work. Measure: the first two periods fit the course dates; the analysis is optional and can wait.
+
+### Success, as outcomes
+
+A public SeaSketch project with five documented layers, a sketch class and a working report; one OBIS dataset on ODP; one notebook with a DOI and a SWHID. Results, not intentions.
+
+### Principles
+
+Open data and open code, cited and archived. Local knowledge before global layers: one email to the Sharks Board or a Wild Coast organisation before any boundary is published as more than a course exercise.
 
 Who should decide where a marine protected area ends: the map, or the people who live from that sea?
