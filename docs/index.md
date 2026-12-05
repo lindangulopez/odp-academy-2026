@@ -243,6 +243,36 @@ The sardine layer, from iNaturalist, shows only a few grid cells, near Scottburg
   </div>
 </section>
 
+<section class="sidecar" markdown="1">
+  <figure class="side-media">
+    <a href="https://www.seasketch.org/sardine-run-coast/app" title="Open the Sardine Run Coast project in SeaSketch"><img src="img/module4/sardine_run_zone_report.jpg" alt="The southern end of a test Sardine Run Zone in SeaSketch, from Port St Johns past Coffee Bay towards KuGompo City, with its size report: 24,874 km², 2.3% of South Africa's EEZ, none in the high seas. Click to open the project."></a>
+    <figcaption>A test <em>Sardine Run Zone</em> (grey), its southern end past Coffee Bay, with the size report SeaSketch gives for each zone: 24,874 km², 2.3% of South Africa's EEZ, none in the high seas; click the map to open the project. Data: GSFM, GRID-Arendal; ProtectedSeas Navigator V2; both CC BY 4.0, via ODP; Convention on Biological Diversity; Marine Regions; basemap © Mapbox, © OpenStreetMap contributors.</figcaption>
+  </figure>
+  <div class="side-text" markdown="1">
+<div class="step" markdown="1">
+
+### Draw your own zone
+
+You can use the [app](https://www.seasketch.org/sardine-run-coast/app) to draw your own sardine run zone and say how it should be protected. SeaSketch clips it to South Africa's waters and reports its size straight away.
+
+</div>
+<div class="step" markdown="1">
+
+### What the form asks
+
+When you draw a zone, the form asks how strongly it should be protected, which fishing should continue (shore and subsistence fishing, beach-seine netting for sardines, line fishing), whether the rules should apply all year or only during the run, and why you chose that spot.
+
+</div>
+<div class="step" markdown="1">
+
+### Join the project
+
+Over the holidays I will add OBIS records of sardine and the animals that follow it. Draw a zone and join the discussion in the [app](https://www.seasketch.org/sardine-run-coast/app), or help with the data on [GitHub](https://github.com/lindangulopez/odp-academy-2026/issues).
+
+</div>
+  </div>
+</section>
+
 <div class="read" markdown="1">
 
 ## Let's talk
