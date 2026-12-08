@@ -14,7 +14,7 @@ hide:
     <p class="kicker">ODP Academy · November to December 2026</p>
     <h2>Working with Ocean Data, from the coast I grew up on</h2>
     <p class="dek">My progress in HUB Ocean's course on the Ocean Data Platform, and what one question about the Wild Coast seafloor led to.</p>
-    <p class="byline">Linda Angulo Lopez · updated 4 December 2026</p>
+    <p class="byline">Linda Angulo Lopez · updated 8 December 2026</p>
     <span class="scroll-cue">Scroll to read ↓</span>
   </div>
   <span class="credit">Photo: the Indian Ocean at Margate, KwaZulu-Natal South Coast, by <a href="https://www.flickr.com/photos/65695019@N07/54280264565">Bernard Dupont</a> (CC BY-SA 2.0), via Flickr.</span>

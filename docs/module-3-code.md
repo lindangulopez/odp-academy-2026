@@ -39,6 +39,8 @@ The same layers in QGIS (`QGIS/QGIS-exo3.qgz`, kept local):
 
 **29 November 2026.** Group 21's shared dataset, *Group 21 - all places*, made and in the group's collection; my own dataset fixed to hold only my place, the Port St Johns canyons; my Module 2 layers on Zenodo, [doi:10.5281/zenodo.24659418](https://doi.org/10.5281/zenodo.24659418). How, and the mistakes on the way: [Tutorial: Lab 3, step by step](module-3-lab3-ready-tutorial.md).
 
+**8 December 2026.** My place is now in Group 21's shared dataset, *Group 21 - all places* (`b3f9ca56-12e3-4000-a2dc-907c66b7f17c`), added with my updated notebook, [`lab3_prepare_my_place_2026-12-08.ipynb`](https://github.com/lindangulopez/odp-academy-2026/blob/main/notebooks/lab3_prepare_my_place_2026-12-08.ipynb). The group had two datasets with that name; the one I made on 29 November stayed empty, and HUB Ocean asked us to use the other.
+
 ## Optional: Code with an AI helper
 
 **29 November 2026.** With the course's helper file for AI assistants, Claude Code wrote [`lab3_ai_helper_obis_species.ipynb`](https://github.com/lindangulopez/odp-academy-2026/blob/main/notebooks/lab3_ai_helper_obis_species.ipynb). Run in my Workspace, it put 4,071 OBIS species records of 762 taxa, from inside my place, into a new ODP dataset, *Group 21 - Linda - species*, with column descriptions, description, tags, licence (CC BY-NC 4.0, the strictest of the sources kept) and citation. 101 records from a source marked Restricted are left out.

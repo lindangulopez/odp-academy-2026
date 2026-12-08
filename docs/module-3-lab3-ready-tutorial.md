@@ -1,8 +1,8 @@
 # Tutorial: Lab 3, step by step
 
-**Linda Angulo Lopez, 29 November 2026.** ODP Academy, *Working with Ocean Data on ODP*, Module 3: Code, *Lab 3: Our places together*.
+**Linda Angulo Lopez, 29 November 2026, updated 8 December 2026.** ODP Academy, *Working with Ocean Data on ODP*, Module 3: Code, *Lab 3: Our places together*.
 
-Lab 3 puts each person's Lab 2 place on one shared map. It has three parts: (i) a group dataset that everyone can write to, (ii) your own dataset, holding your place as one row, and (iii) a Map Explorer view of your place for the assignment. This is how I did them for Group 21, in order, with the mistakes I made so you can skip them.
+Lab 3 puts each person's Lab 2 place on one shared map. It has four parts: (i) a group dataset that everyone can write to, (ii) your own dataset, holding your place as one row, (iii) your place added to the group dataset, and (iv) a Map Explorer view of your place for the assignment. This is how I did them for Group 21, in order, with the mistakes I made so you can skip them.
 
 ## The three UUIDs
 
@@ -11,14 +11,16 @@ Every dataset on ODP has a UUID, on its page under **UUID**. Lab 3 uses several,
 | What | Group 21 |
 | --- | --- |
 | My own dataset (my place) | `363b2cc8-dcac-4ef8-aed0-44464d365eee` |
-| The group dataset (everyone's places) | `c67bd440-2888-40c1-95a6-41ab4a95d954` |
+| The group dataset (everyone's places) | `b3f9ca56-12e3-4000-a2dc-907c66b7f17c` |
 | The group's collection | `1e1d78ff-3c8f-4486-95a5-52d5d0f01d42` |
 
 I pasted the wrong one twice. Each time, the error message named the UUID it had used: read it.
 
+**8 December:** Group 21 had two datasets called *Group 21 - all places*. The one I made, `c67bd440-2888-40c1-95a6-41ab4a95d954`, stayed empty; the other already held a place. HUB Ocean asked us to use the one with a place in it, `b3f9ca56-12e3-4000-a2dc-907c66b7f17c`, and the empty one can be deleted.
+
 ## Step 1. The group dataset (one person per group)
 
-Say in the group chat that you will make it, so there are not two. Then on ODP:
+Before you make it, look in the group's collection and in *My Data → Shared with me*: someone may have made it already. Say in the group chat that you will make it, so there are not two. Then on ODP:
 
 1. **My Data → Add New Dataset.** Name: *Group 21 - all places*. A one-line description and a few tags. No files: it stays empty, and each person's notebook adds a row.
 2. **Manage Access.** The group *WIO Intro 2026 - Group 21* as **Editor**, and *WIO Intro 2026 - All* as **Viewer**. Then check the page: the group must be listed under **Editors**. Mine was under Viewers, which gives "403 Forbidden" when the others write.
@@ -56,7 +58,15 @@ Then add your own dataset to the group's collection too: **Collection ⊕**, and
 
 **Close the old lesson notebook.** Later that evening I opened the wrong notebook and ran its "make the table" cell again. It stopped with *Table already exists*, because my place was there. The next cell would have added the Tanzania rows again. If a notebook has your real dataset's UUID in a practice cell, change it to your practice dataset, or delete the notebook.
 
-## Step 3. The map for the assignment
+## Step 3. Your place in the group dataset
+
+Step 2 only prepares your own dataset: it does not write to the group dataset. The Lab 3 notebook does that. In its step 1, paste your own dataset's UUID and the group dataset's UUID, then run it.
+
+On 8 December the group dataset held two places, and mine was not one of them, because the notebook I had run only fixed my own table. My updated notebook, [`lab3_prepare_my_place_2026-12-08.ipynb`](https://github.com/lindangulopez/odp-academy-2026/blob/main/notebooks/lab3_prepare_my_place_2026-12-08.ipynb), now does both. Its steps 4 and 5 measure how much of my place is coral reef (UNEP-WCMC), seagrass (UNEP-WCMC) and protected area (ProtectedSeas), and add my place as one row with the group table's columns: `group_no`, `added_by`, `place_name`, `why`, `area_km2`, `coral_pct`, `seagrass_pct`, `protected_pct` and `geometry`. It adds the row only if there is none by me yet, so running it twice does not add it twice.
+
+Three traps: (i) a space before the UUID, `" b3f9…"`, and ODP does not find the dataset; (ii) the old notebook still open in the Workspace: I ran it first, and it never writes to the group dataset; (iii) the dataset page does not refresh by itself: reload it to see the new row.
+
+## Step 4. The map for the assignment
 
 1. On ODP, open **Map Explorer** and switch on **Search in private data**.
 2. Paste your own dataset's UUID and add it: your place. Once the group's rows are in, add the group dataset instead and colour it by `protected_pct`.

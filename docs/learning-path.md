@@ -19,6 +19,11 @@ The course runs from 12 November to 18 December 2026, 2 to 4 hours a week. A new
 
 <div class="timeline" markdown="1">
 <div class="entry" markdown="1">
+<span class="date">8 December 2026</span>
+
+**Lab 3 finished.** My place, the Port St Johns canyons, is now in Group 21's shared dataset, *Group 21 - all places*, with its area and its coral reef, seagrass and protected-area percentages. The group had two datasets with that name, and mine was the empty one. How: [Tutorial: Lab 3, step by step](module-3-lab3-ready-tutorial.md#step-3-your-place-in-the-group-dataset).
+</div>
+<div class="entry" markdown="1">
 <span class="date">4 December 2026</span>
 
 **Course completed.** Module 4 in SeaSketch: Lab 4 posted, *Pondoland to Durban: the sardine run coast*, and my own project, [Sardine Run Coast](https://www.seasketch.org/sardine-run-coast/app), with seven layers, a sketch class and South Africa's EEZ. Still to come: the closing webinar on Thursday 10 December, then a deeper dive over the holidays, the sardine records from OBIS, a working report, and the [Zenodo article](#after-the-course-a-zenodo-article). See the [Module 4 page](module-4-plan.md).
