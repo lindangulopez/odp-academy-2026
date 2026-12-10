@@ -1,5 +1,5 @@
 {
-  "@context": "https://w3id.org/codemeta/3.0",
+  "@context": "https://w3id.org/codemeta/3.1",
   "type": "SoftwareSourceCode",
   "name": "ODP Academy, Working with Ocean Data on ODP: progress site and notebooks",
   "description": "My progress site and notebooks for the ODP Academy course Working with Ocean Data on ODP (HUB Ocean, WIOMSA and SeaSketch, November to December 2026). It holds a MkDocs story-map site and Python notebooks on the Ocean Data Platform (ODP): the Wild Coast seafloor exercise (Module 2), which finds canyons, not seamounts, off the Wild Coast of South Africa; reading and writing ODP tables from an ODP Workspace (Module 3); preparing the Lab 3 group and own datasets; and bringing OBIS species records for my Lab 2 place, the Port St Johns canyons, into ODP with full metadata. Derived layers are in outputs/.",
@@ -23,7 +23,7 @@
   "url": "https://lindangulopez.github.io/odp-academy-2026/",
   "issueTracker": "https://github.com/lindangulopez/odp-academy-2026/issues",
   "dateCreated": "2026-11-22",
-  "dateModified": "2026-11-29",
+  "dateModified": "2026-12-10",
   "developmentStatus": "https://www.repostatus.org/#active",
   "programmingLanguage": [
     "Python",
